@@ -161,6 +161,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://famjar.eu/uvjeti.html"/>
   </url>
   <url>
+    <loc>https://famjar.eu/impresum.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://famjar.eu/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://famjar.eu/en/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://famjar.eu/de/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://famjar.eu/sl/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://famjar.eu/impresum.html"/>
+  </url>
+  <url>
+    <loc>https://famjar.eu/en/impresum.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://famjar.eu/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://famjar.eu/en/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://famjar.eu/de/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://famjar.eu/sl/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://famjar.eu/impresum.html"/>
+  </url>
+  <url>
+    <loc>https://famjar.eu/de/impresum.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://famjar.eu/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://famjar.eu/en/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://famjar.eu/de/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://famjar.eu/sl/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://famjar.eu/impresum.html"/>
+  </url>
+  <url>
+    <loc>https://famjar.eu/sl/impresum.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://famjar.eu/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://famjar.eu/en/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://famjar.eu/de/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://famjar.eu/sl/impresum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://famjar.eu/impresum.html"/>
+  </url>
+  <url>
     <loc>https://famjar.eu/brisanje-racuna.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.2</priority>
