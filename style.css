@@ -22,7 +22,10 @@ h2{font-size:28px;text-align:center;color:#0D47A1;margin:0 0 20px}
 .feature{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
 .feature h3{margin:6px 0 6px;font-size:18px}.feature p{margin:0;color:#4b5563}
 .ico{font-size:30px}
-.shots .row{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;justify-content:center}
+.shots .row,.howto .row{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;justify-content:center}
+.howto figure{margin:0;flex:none;width:220px;text-align:center}
+.howto video{width:220px;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.12);background:#eef}
+.howto figcaption{font-size:14px;margin-top:8px;color:#333}
 .shots img{width:220px;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.12);flex:none}
 .center{text-align:center}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:760px;margin:20px auto 0}
@@ -37,4 +40,4 @@ footer{text-align:center;padding:36px 20px 48px;color:#4b5563}
 .small-hero{padding-bottom:16px}.brand{color:#fff;text-decoration:none}
 .doc{max-width:760px;background:#fff;border-radius:18px;padding:24px 28px;margin:24px auto 48px}
 .doc h1{font-size:28px;color:#0D47A1}
-@media (max-width:760px){.hero-in{flex-direction:column;text-align:center}.lead{margin:0 auto}.trust{justify-content:center}.hero-shot{width:240px}.shots img{width:180px}.shots .row{justify-content:flex-start}}
+@media (max-width:760px){.hero-in{flex-direction:column;text-align:center}.lead{margin:0 auto}.trust{justify-content:center}.hero-shot{width:240px}.shots img{width:180px}.shots .row,.howto .row{justify-content:flex-start}.howto figure,.howto video{width:180px}}
