@@ -109,7 +109,9 @@ E-mail za pitanja o privatnosti: <b>support@famjar.eu</b></p>
 <h2>8. Sigurnost</h2>
 <ul>
   <li>Sva komunikacija između aplikacije i servera šifrirana je (HTTPS).</li>
+  <li>Baza podataka i fotografije računa na serveru spremljene su šifrirano (AES-256), kao i sigurnosne kopije.</li>
   <li>Lozinke se ne spremaju, nego samo njihov sigurnosni sažetak (bcrypt).</li>
+  <li>Dvofaktorska prijava (po želji): tajni ključ za aplikaciju za autentifikaciju spremljen je šifrirano, a rezervni kodovi samo kao sigurnosni sažetak (bcrypt).</li>
   <li>Sesija prijave spremljena je šifrirano (na mobitelu u sigurnoj pohrani sustava, u web verziji u pregledniku). Odjava je briše.</li>
   <li>Sesije se mijenjaju pri svakoj obnovi. Sumnja na krađu poništava sve sesije.</li>
   <li>Pristup podacima grupe provjerava server pri svakom zahtjevu.</li>

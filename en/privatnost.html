@@ -110,7 +110,9 @@ E-mail for privacy questions: <b>support@famjar.eu</b></p>
 <h2>8. Security</h2>
 <ul>
   <li>All communication between the app and the server is encrypted (HTTPS).</li>
+  <li>The database and receipt photos on the server are stored encrypted (AES-256), and so are the backups.</li>
   <li>Passwords are not stored, only their secure hash (bcrypt).</li>
+  <li>Two-step sign-in (optional): the authenticator app secret is stored encrypted, backup codes only as a secure hash (bcrypt).</li>
   <li>The sign-in session is stored encrypted (on the phone in the system's secure storage, in the web version in the browser). Signing out deletes it.</li>
   <li>Sessions change on every renewal. A suspected theft cancels all sessions.</li>
   <li>The server checks access to group data on every request.</li>

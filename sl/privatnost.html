@@ -110,7 +110,9 @@ E-pošta za vprašanja o zasebnosti: <b>support@famjar.eu</b></p>
 <h2>8. Varnost</h2>
 <ul>
   <li>Vsa komunikacija med aplikacijo in strežnikom je šifrirana (HTTPS).</li>
+  <li>Podatkovna baza in fotografije računov na strežniku so shranjene šifrirano (AES-256), prav tako varnostne kopije.</li>
   <li>Gesla se ne shranjujejo, shrani se samo njihov varni povzetek (bcrypt).</li>
+  <li>Dvostopenjska prijava (po želji): ključ za aplikacijo za preverjanje pristnosti je shranjen šifrirano, rezervne kode le kot varni povzetek (bcrypt).</li>
   <li>Seja prijave je shranjena šifrirano (na telefonu v varni shrambi sistema, v spletni različici v brskalniku). Odjava jo izbriše.</li>
   <li>Seje se spremenijo ob vsakem podaljšanju. Sum kraje prekliče vse seje.</li>
   <li>Dostop do podatkov skupine strežnik preveri pri vsaki zahtevi.</li>
