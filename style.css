@@ -29,6 +29,10 @@ h2{font-size:28px;text-align:center;color:#0D47A1;margin:0 0 20px}
 .howto video{width:220px;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.12);background:#eef}
 .howto figcaption{font-size:14px;margin-top:8px;color:#333}
 .howto figure.wide,.howto figure.wide video{width:460px}
+.howto figure.tour{width:100%;max-width:820px;margin:0 auto 28px}
+.howto figure.tour a,.howto figure.tour iframe{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.12);background:#0d47a1}
+.howto figure.tour img{width:100%;height:100%;object-fit:cover;display:block}
+.howto figure.tour .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:32px;line-height:76px;text-align:center}
 .shots img{width:220px;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.12);flex:none}
 .center{text-align:center}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:760px;margin:20px auto 0}
